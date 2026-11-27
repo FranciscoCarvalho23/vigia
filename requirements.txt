@@ -1,0 +1,9 @@
+ultralytics>=8.3
+lap>=0.5
+opencv-python>=4.8
+numpy>=1.24
+pandas>=2.0
+streamlit>=1.40
+plotly>=5.0
+imageio-ffmpeg>=0.5  # H.264 encoding when ffmpeg is not installed system-wide
+pytest>=8

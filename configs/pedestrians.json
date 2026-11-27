@@ -1,0 +1,11 @@
+{
+  "model": "yolo11n.pt",
+  "confidence": 0.3,
+  "classes": [0],
+  "lines": [
+    {"name": "Crossing", "start": [0.56, 0.20], "end": [0.56, 0.62]}
+  ],
+  "zones": [
+    {"name": "Junction", "polygon": [[0.40, 0.28], [0.74, 0.22], [0.82, 0.50], [0.44, 0.56]]}
+  ]
+}

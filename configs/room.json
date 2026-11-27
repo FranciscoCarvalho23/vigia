@@ -1,0 +1,11 @@
+{
+  "model": "yolo11n.pt",
+  "confidence": 0.35,
+  "classes": [0],
+  "lines": [
+    {"name": "Entrance", "start": [0.97, 0.75], "end": [0.03, 0.75]}
+  ],
+  "zones": [
+    {"name": "Left door", "polygon": [[0.0, 0.30], [0.22, 0.30], [0.22, 0.72], [0.0, 0.72]]}
+  ]
+}

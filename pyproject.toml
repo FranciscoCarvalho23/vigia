@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vigia"
+version = "1.0.0"
+description = "Object detection, multi-object tracking and video analytics (line counting, zones, dwell time, speed, heatmaps)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "ultralytics>=8.3",
+    "lap>=0.5",
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "plotly>=5.0"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+vigia = "vigia.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vigia*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: runs the real YOLO model on sample videos"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 135
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731"]
